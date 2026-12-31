@@ -1,0 +1,11 @@
+{
+  "staff": [
+    "A",
+    "B"
+  ],
+  "assets": {
+    "orders": "A",
+    "leads": null,
+    "notes": "Z"
+  }
+}
